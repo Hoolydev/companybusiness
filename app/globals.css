@@ -1,0 +1,1202 @@
+@import "tailwindcss";
+
+:root{--ink:#171717;--paper:#f6f3ee;--orange:#2f82c4;--gold:#28a9df;--wine:#596168;--muted:#6b6965}
+
+
+*{box-sizing:border-box}
+
+
+html{scroll-behavior:smooth}
+
+
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}img{-webkit-user-drag:none;user-drag:none;pointer-events:none}input,textarea,select{-webkit-user-select:text;user-select:text}.heroQuote{font-size:clamp(38px,4.6vw,68px);line-height:1.06}.heroQuote em{display:block;margin-top:7px;font-size:.68em;white-space:nowrap;letter-spacing:-.025em}@media(max-width:760px){.heroQuote em{font-size:.58em;white-space:normal}}@media print{body{display:none!important}}
+
+
+.leadership{display:grid;grid-template-columns:42% 58%;background:#e8edf0;min-height:650px}
+
+.leaderPhoto{overflow:hidden;min-height:650px}
+
+.leaderPhoto img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 30%}.leaderPhoto{position:relative}.leaderPhoto .leaderSecondary{position:absolute;right:24px;bottom:24px;width:43%;height:31%;object-fit:cover;object-position:center;border:6px solid #fff;box-shadow:0 14px 35px #17232a55}
+
+.leaderText{padding:90px 8vw;display:flex;flex-direction:column;justify-content:center}
+
+.leaderText h2{font-size:clamp(32px,3.3vw,50px);line-height:1;margin:15px 0 12px;letter-spacing:-.04em;white-space:nowrap}
+
+.leaderText h3{font-size:13px;letter-spacing:.17em;text-transform:uppercase;color:#596168;margin:0 0 42px}
+
+.leaderText blockquote{font-family:Georgia,serif;font-size:25px;line-height:1.45;margin:0 0 30px;padding-left:24px;border-left:4px solid #2f82c4;max-width:760px}
+
+.leaderText p{color:#596168;line-height:1.75;max-width:720px}
+
+
+.portfolio{padding:110px 7vw;background:#fff}
+
+.portfolioHead{display:grid;grid-template-columns:1fr 2fr 1fr;gap:5vw;align-items:end;margin-bottom:60px}
+
+.portfolioHead h2{font-size:clamp(36px,4vw,60px);line-height:1.05;letter-spacing:-.04em;margin:0}
+
+.portfolioHead p{color:#596168;line-height:1.7}
+
+.clientGrid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+
+.clientGrid article{border:1px solid #cdd4d8;background:#f5f7f8}
+
+.clientLogo{height:310px;display:flex;align-items:center;justify-content:center;background:#004b42;overflow:hidden}
+
+.clientLogo.lightLogo{background:#f7f8fa}
+
+.clientLogo img{width:100%;height:100%;object-fit:contain}
+
+.lightLogo img{padding:35px}
+
+.clientInfo{padding:35px}
+
+.clientInfo>span{font-size:10px;letter-spacing:.19em;color:#2f82c4;font-weight:bold}
+
+.clientInfo h3{font-size:30px;margin:14px 0}
+
+.clientInfo p{color:#596168;line-height:1.65}
+
+.portfolioNote{display:block;margin-top:24px;color:#7a7f82;line-height:1.6}
+
+
+.saasPortfolio{display:grid;grid-template-columns:40% 60%;margin-top:28px;background:#202a31;color:#fff;overflow:hidden}
+
+.saasImage{min-height:640px}
+
+.saasImage img{width:100%;height:100%;object-fit:cover;object-position:center top}
+
+.saasContent{padding:65px 6vw}
+
+.saasContent>h2{font-size:clamp(34px,4vw,56px);margin:15px 0}
+
+.saasContent>p{color:#c9d1d5;line-height:1.7}
+
+.productCards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:38px}
+
+.productCards article{background:#fff;color:#171717;padding:28px;min-height:250px}
+
+.productCards small{font-size:9px;letter-spacing:.15em;color:#f27b18;font-weight:bold}
+
+.productCards h3{font-size:26px;margin:18px 0}
+
+.productCards p{font-size:13px;line-height:1.65;color:#596168}
+
+.relationNote{font-size:10px!important;margin-top:22px}
+
+
+.eccobioFeature{padding:110px 7vw;background:#f2f1e9}
+
+.eccobioTop{display:grid;grid-template-columns:2fr 1fr;gap:8vw;align-items:end;margin-bottom:55px}
+
+.eccobioTop h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.04em;margin:18px 0 0;color:#11402c}
+
+.eccobioTop>p{line-height:1.75;color:#4b5b52}
+
+.eccobioHistory{margin:0;background:#11402c}
+
+.eccobioHistory img{width:100%;display:block}
+
+.eccobioHistory figcaption{color:#dbe6a5;padding:14px 22px;font-size:9px;letter-spacing:.17em;text-transform:uppercase}
+
+.eccobioSummary{display:grid;grid-template-columns:repeat(4,1fr);margin-top:25px;border-top:1px solid #afbaa7;border-left:1px solid #afbaa7}
+
+.eccobioSummary article{padding:28px;border-right:1px solid #afbaa7;border-bottom:1px solid #afbaa7;min-height:260px}
+
+.eccobioSummary article>span{font-size:10px;color:#6baa3a;font-weight:bold}
+
+.eccobioSummary h3{color:#11402c;font-size:22px;margin:25px 0 15px}
+
+.eccobioSummary p{font-size:13px;line-height:1.65;color:#4b5b52}
+
+.eccobioValues{display:grid;grid-template-columns:repeat(5,1fr);background:#11402c;color:#fff;margin-top:25px}
+
+.eccobioValues span{text-align:center;padding:20px 8px;font-size:9px;letter-spacing:.13em;border-right:1px solid #ffffff26}
+
+.clientMore{display:inline-block;margin-top:14px;font-size:12px;font-weight:bold;color:#2f82c4;border-bottom:1px solid #2f82c4;padding-bottom:5px}
+
+
+.hydroFeature{display:grid;grid-template-columns:40% 60%;margin-top:28px;background:#11402c;color:#fff}
+
+.hydroText{padding:55px 4vw}
+
+.hydroText h2{font-size:clamp(29px,3vw,45px);line-height:1.12;margin:18px 0 28px}
+
+.hydroText>p{color:#d3dfd7;line-height:1.7}
+
+.hydroBenefits{display:grid;grid-template-columns:1fr 1fr;margin-top:30px;gap:8px}
+
+.hydroBenefits span{background:#ffffff12;padding:13px;font-size:10px;line-height:1.4}
+
+.hydroFeature figure{margin:0;background:#fff;display:flex;flex-direction:column}
+
+.hydroFeature figure img{width:100%;height:100%;object-fit:contain}
+
+.hydroFeature figcaption{color:#11402c;padding:12px 18px;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+
+
+.transactions{padding:110px 7vw;background:#e8edf0}
+
+.transactionTitle{display:grid;grid-template-columns:1fr 2fr 1fr;gap:5vw;align-items:end;margin-bottom:60px}
+
+.transactionTitle h2{font-size:clamp(30px,3.35vw,50px);line-height:1.13;letter-spacing:-.04em;margin:0}
+
+.transactionTitle>p{color:#596168;line-height:1.7}
+
+.transactionFlow{display:grid;grid-template-columns:repeat(3,1fr);background:#b8c2c8;gap:1px}
+
+.transactionFlow article{background:#fff;padding:36px;min-height:260px}
+
+.transactionFlow span{font-size:11px;color:#2f82c4;font-weight:bold}
+
+.transactionFlow h3{font-size:22px;margin:32px 0 14px}
+
+.transactionFlow p,.solutionGrid p{color:#596168;line-height:1.65;font-size:14px}
+
+.solutionGrid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:25px;gap:14px}
+
+.solutionGrid>div{background:#24323b;color:#fff;padding:28px;min-height:230px}
+
+.solutionGrid small{color:#28a9df;font-size:9px;letter-spacing:.18em;font-weight:bold}
+
+.solutionGrid h3{font-size:20px;margin:22px 0 12px}
+
+.solutionGrid p{color:#c7d0d5}
+
+
+.companyReach{display:grid;grid-template-columns:repeat(5,1fr);margin-top:50px;border-top:1px solid #aeb9bf;border-bottom:1px solid #aeb9bf}
+
+.companyReach>div{padding:30px 22px;border-right:1px solid #aeb9bf}
+
+.companyReach>div:last-child{border-right:0}
+
+.companyReach span{display:block;font-size:clamp(27px,3vw,44px);font-weight:600;color:#2f82c4;letter-spacing:-.04em}
+
+.companyReach p{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#596168}
+
+.reachNote{font-size:10px;color:#7b858b;margin-top:12px}
+
+
+a{color:inherit;text-decoration:none}
+
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #28a9df;outline-offset:3px}
+
+
+.topbar{height:92px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:20}
+
+
+.brand{display:flex;align-items:center;gap:13px}
+
+
+.brand img{width:218px;height:64px;object-fit:contain;object-position:left center}
+
+
+.brand>span:last-child{display:flex;flex-direction:column;line-height:1}
+
+
+.brand b{font-size:18px;letter-spacing:.14em}
+
+
+.brand small{font-size:9px;letter-spacing:.27em;margin-top:6px}
+
+
+.brandMark{width:34px;height:35px;display:flex;align-items:flex-end;gap:2px}
+
+
+.brandMark i{display:block;width:10px;background:var(--orange)}
+
+
+.brandMark i:nth-child(1){height:18px}
+
+
+.brandMark i:nth-child(2){height:27px;background:var(--gold)}
+
+
+.brandMark i:nth-child(3){height:35px;background:var(--wine)}
+
+
+nav{display:flex;gap:34px;font-size:14px}
+
+
+nav a:hover{color:var(--orange)}
+
+
+.navCta{background:var(--ink);color:#fff;padding:14px 19px;font-size:13px}
+
+
+.navCta span{color:var(--gold);margin-left:16px}
+
+
+.hero{min-height:calc(100vh - 92px);position:relative;overflow:hidden;background:#f8f6f2}
+
+
+.heroGrid{padding:11vh 5vw 12vh;width:68%;position:relative;z-index:2}
+
+
+.eyebrow,.kicker{font-size:11px;font-weight:bold;letter-spacing:.22em}
+
+
+.eyebrow{display:flex;align-items:center;gap:10px}
+
+
+.eyebrow span{width:30px;height:3px;background:var(--orange)}
+
+
+h1{font-size:clamp(48px,6.2vw,92px);letter-spacing:-.055em;line-height:.98;margin:28px 0;font-weight:600}
+
+
+h1{font-size:clamp(42px,5.1vw,74px);line-height:1.02}
+
+
+h1 em{font-family:Georgia,serif;font-weight:400;color:var(--orange)}
+
+
+.heroGrid>p{font-size:18px;line-height:1.65;max-width:650px;color:#595652}
+
+
+.eyebrow{color:#2f82c4;font-weight:700}
+
+
+.heroActions{display:flex;align-items:center;gap:35px;margin-top:38px}
+
+
+.primary{display:inline-flex;align-items:center;gap:44px;background:var(--orange);color:#fff;padding:19px 24px;font-size:14px}
+
+
+.primary b{font-size:20px}
+
+
+.textLink{font-size:14px;border-bottom:1px solid #999;padding:12px 0}
+
+
+.textLink span{margin-left:18px}
+
+
+.heroArt{position:absolute;right:0;top:0;width:35%;height:100%;background:#262525;overflow:hidden}
+
+
+.heroArt{background-image:linear-gradient(180deg,rgba(18,35,46,.32),rgba(18,35,46,.82)),url('/cbh-executive-background.jpg');background-size:cover;background-position:center}
+
+.heroArt:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(47,130,196,.12),transparent 50%)}
+
+
+.orangeBlock{position:absolute;background:var(--orange);width:54%;height:47%;right:0;top:0}
+
+
+.orangeBlock,.goldBlock{display:none}
+
+
+.goldBlock{position:absolute;background:var(--gold);width:37%;height:31%;left:0;bottom:0}
+
+
+.heroNumber{position:absolute;right:7%;bottom:12%;font-size:clamp(80px,12vw,190px);font-weight:900;color:#fff;letter-spacing:-.1em;opacity:.95}
+
+
+.heroNumber{right:8%;bottom:9%;font-size:clamp(76px,9vw,150px);text-shadow:0 5px 24px rgba(0,0,0,.55);letter-spacing:-.07em}
+
+
+.heroNumber span{color:var(--orange)}
+
+
+.line{position:absolute;height:1px;background:#ffffff55;width:130%;transform:rotate(-34deg);left:-15%}
+
+
+.l1{top:30%}
+
+
+.l2{top:55%}
+
+
+.l3{top:78%}
+
+
+.heroFoot{position:absolute;bottom:22px;left:5vw;right:3vw;z-index:3;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.16em;color:#777;text-transform:uppercase}
+
+
+.heroFoot span:last-child{color:#ddd}
+
+
+.statement{padding:120px 7vw;display:grid;grid-template-columns:25% 75%;background:#fff}
+
+
+.sectionLabel{font-size:11px;letter-spacing:.22em;font-weight:bold;border-top:3px solid var(--orange);padding-top:15px;width:150px}
+
+
+.statement h2,.sectionHead h2,.sectorIntro h2,.contact h2{font-size:clamp(34px,4.3vw,64px);line-height:1.08;letter-spacing:-.04em;margin:0 0 38px;max-width:920px}
+
+
+.statement h2,.sectionHead h2,.sectorIntro h2,.contact h2{font-size:clamp(30px,3.35vw,50px);line-height:1.13}
+
+
+.historyStamp{display:flex;align-items:center;gap:20px;margin:30px 0 5px;padding:18px 0;border-top:1px solid #ccd2d5;border-bottom:1px solid #ccd2d5;max-width:760px}
+
+.historyStamp b{font-size:30px;color:#2f82c4}
+
+.historyStamp span{font-size:12px;line-height:1.5;letter-spacing:.04em;color:#596168}
+
+
+.brandOrigin{display:grid;grid-template-columns:42% 58%;background:#fff}
+
+.originVisual{min-height:560px;background:linear-gradient(135deg,#e8edf0,#fff);display:flex;align-items:center;justify-content:center;padding:6vw}
+
+.originVisual img{width:100%;max-width:560px}
+
+.originText{padding:90px 8vw}
+
+.originText h2{font-size:clamp(30px,3.35vw,50px);line-height:1.13;letter-spacing:-.04em;margin:18px 0 35px}
+
+.originText p{color:#596168;line-height:1.78;max-width:760px}
+
+.originText blockquote{font-family:Georgia,serif;font-size:24px;border-left:4px solid #2f82c4;padding-left:22px;margin:35px 0 0}
+
+.policyCta{display:inline-block;margin-top:35px;color:#fff;border-bottom:1px solid #fff;padding-bottom:8px;font-size:13px}
+
+
+.statement>div:last-child>p{max-width:760px;font-size:17px;line-height:1.8;color:var(--muted)}
+
+
+.inlineLink{display:inline-block;margin-top:25px;font-weight:bold;border-bottom:2px solid var(--orange);padding-bottom:8px}
+
+
+.inlineLink span{margin-left:30px;color:var(--orange)}
+
+
+.services{padding:110px 7vw}
+
+
+.sectionHead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:65px}
+
+
+.kicker{display:block;color:var(--orange);margin-bottom:20px}
+
+
+.sectionHead h2{margin:0}
+
+
+.sectionHead>p{width:32%;line-height:1.7;color:var(--muted)}
+
+
+.serviceGrid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bbb;border-left:1px solid #bbb}
+
+
+.serviceGrid article{min-height:300px;padding:30px;position:relative;border-right:1px solid #bbb;border-bottom:1px solid #bbb;background:#f8f6f2;transition:.25s}
+
+
+.serviceGrid article:hover{background:#fff;transform:translateY(-4px)}
+
+
+.serviceGrid article>span{font-size:11px;color:var(--orange);font-weight:bold}
+
+
+.serviceGrid h3{font-size:23px;margin-top:38px}
+
+
+.serviceGrid p{line-height:1.65;color:var(--muted);font-size:14px}
+
+
+.serviceGrid a{position:absolute;right:25px;bottom:22px;font-size:24px;color:var(--orange)}
+
+
+.sectors{background:#1f1f1f;color:#fff;padding:110px 7vw}
+
+
+.light{border-color:var(--gold)}
+
+
+.sectorIntro{display:flex;justify-content:space-between;margin:45px 0 80px}
+
+
+.sectorIntro p{width:31%;color:#bdbdbd;line-height:1.7}
+
+
+.sectorList{display:grid;gap:1px;background:#555}
+
+
+.sectorList article{display:grid;grid-template-columns:35% 65%;background:#252525;min-height:340px}
+
+
+.sectorVisual{position:relative;overflow:hidden;background:linear-gradient(135deg,#402014,#2f82c4 60%,#28a9df)}
+
+
+.sectorVisual:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff55;border-radius:50%;right:-50px;bottom:-70px;box-shadow:0 0 0 45px #ffffff12,0 0 0 90px #ffffff0b}
+
+
+.v2{background:linear-gradient(135deg,#111 10%,#4b4a47 55%,#2f82c4)}
+
+
+.sectorVisual.v2{background-image:linear-gradient(180deg,rgba(11,50,35,.08),rgba(11,50,35,.72)),url('/eccobio-nossa-historia.jpeg');background-size:cover;background-position:center}
+
+.visualCaption{position:absolute;left:28px;bottom:22px;font-size:10px;letter-spacing:.16em;color:#fff;text-shadow:0 2px 8px #000}
+
+
+.sectorList article.eccobioBanner{grid-template-columns:1fr}
+
+.eccobioBanner .sectorVisual{height:auto;min-height:0;aspect-ratio:1.5;background-size:contain;background-repeat:no-repeat;background-color:#f2f1ea;background-position:center}
+
+.eccobioBanner>div:last-child{padding:42px 6vw;display:grid;grid-template-columns:1fr 1.5fr;gap:15px 45px;align-items:start}
+
+.eccobioBanner>div:last-child small,.eccobioBanner>div:last-child h3{grid-column:1}
+
+.eccobioBanner>div:last-child p,.eccobioBanner>div:last-child a{grid-column:2}
+
+.eccobioBanner>div:last-child p{grid-row:1/3;margin-top:0}
+
+.eccobioBanner>div:last-child a{justify-self:start}
+.sectorVisual.v3{background-image:linear-gradient(180deg,rgba(11,50,35,.04),rgba(11,50,35,.46)),url('/tecnologia-mineral-banner.png');background-size:cover;background-position:center}.sectorList article.mineralBanner{grid-template-columns:1fr}.mineralBanner .sectorVisual{height:auto;min-height:0;aspect-ratio:1.777;background-size:contain;background-repeat:no-repeat;background-color:#eaf0ed;background-position:center}.mineralBanner>div:last-child{padding:42px 6vw;display:grid;grid-template-columns:1fr 1.5fr;gap:15px 45px;align-items:start}.mineralBanner>div:last-child small,.mineralBanner>div:last-child h3{grid-column:1}.mineralBanner>div:last-child p,.mineralBanner>div:last-child a{grid-column:2}.mineralBanner>div:last-child p{grid-row:1/3;margin-top:0}.mineralBanner>div:last-child a{justify-self:start}
+
+
+.sectorVisual.v4{background-image:linear-gradient(180deg,rgba(6,24,64,.05),rgba(6,24,64,.42)),url('/c88-fintech-saas-banner.png');background-size:cover;background-position:center}
+
+.sectorList article.c88Banner{grid-template-columns:1fr}
+
+.c88Banner .sectorVisual{height:auto;min-height:0;aspect-ratio:1.777;background-size:contain;background-repeat:no-repeat;background-color:#06183f;background-position:center}
+
+.c88Banner>div:last-child{padding:42px 6vw;display:grid;grid-template-columns:1fr 1.5fr;gap:15px 45px;align-items:start}
+
+.c88Banner>div:last-child small,.c88Banner>div:last-child h3{grid-column:1}
+
+.c88Banner>div:last-child p,.c88Banner>div:last-child a{grid-column:2}
+
+.c88Banner>div:last-child p{grid-row:1/3;margin-top:0}
+
+.c88Banner>div:last-child a{justify-self:start}
+
+
+.v3{background:linear-gradient(135deg,#596168,#29202a 65%,#28a9df)}
+
+
+.sectorVisual span{position:absolute;left:28px;top:25px;font-size:12px;letter-spacing:.2em}
+
+
+.sectorList article>div:last-child{padding:50px 6vw}
+
+
+.sectorList small{color:var(--gold);letter-spacing:.18em;font-weight:bold}
+
+
+.sectorList h3{font-size:35px;margin:18px 0}
+
+
+.sectorList p{color:#bdbdbd;line-height:1.7;max-width:700px}
+
+
+.sectorList a{display:inline-block;margin-top:20px;border-bottom:1px solid var(--orange);padding-bottom:8px}
+
+
+.sectorList a span{color:var(--orange);margin-left:25px}
+
+
+.marketPanel{padding:110px 7vw;background:#fff}.marketHead{display:grid;grid-template-columns:2fr 1fr;gap:7vw;align-items:end;margin-bottom:45px}.marketHead span{font-size:10px;letter-spacing:.2em;color:#2f82c4;font-weight:bold}.marketHead h2{font-size:clamp(34px,4vw,56px);line-height:1.1;margin:18px 0 0}.marketHead p{color:#596168;line-height:1.7}.marketHead a{display:inline-block;color:#2f82c4;border-bottom:1px solid #2f82c4;padding-bottom:6px;font-size:12px}.marketWidget{min-height:520px;border:1px solid #d8e0e5;background:#f7f9fa;padding:8px}.marketWidget>p{padding:30px;color:#718088}.marketNote{display:grid;grid-template-columns:1fr 2fr 1fr;gap:25px;margin-top:20px;padding-top:20px;border-top:1px solid #d8e0e5}.marketNote b{font-size:11px;letter-spacing:.12em;text-transform:uppercase}.marketNote p,.marketNote span{font-size:10px;line-height:1.6;color:#718088}.insight{padding:130px 12vw;background:var(--wine);color:#fff}
+
+
+.insight>span{font-size:11px;letter-spacing:.25em}
+
+
+.insight blockquote{font-family:Georgia,serif;font-size:clamp(34px,4.5vw,68px);line-height:1.18;margin:45px 0 0;max-width:1100px}
+
+
+.insight blockquote{font-size:clamp(30px,3.5vw,52px);line-height:1.25}
+
+
+.contactActions{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+
+.contactActions .primary{margin-top:18px}
+
+.whatsapp{display:inline-flex;align-items:center;justify-content:space-between;min-width:290px;background:#176b55;color:#fff;padding:17px 22px;font-size:14px}
+
+.whatsapp b{font-size:18px}
+
+.mailLink{font-size:14px;border-bottom:1px solid #171717;padding:10px 0;margin-top:4px}
+
+
+.legalInfo{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin-top:40px;max-width:560px;padding-top:22px;border-top:1px solid #17171755}
+
+.legalInfo span{font-size:9px;letter-spacing:.16em}
+
+.legalInfo b{font-size:12px}
+
+
+.policyPage{background:#f4f6f7;min-height:100vh}
+
+.policyHeader{height:92px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;border-bottom:1px solid #d7dde0}
+
+.policyHeader>a:last-child{font-size:13px}
+
+.policyHero{padding:100px 12vw;background:#1d2a32;color:#fff}
+
+.policyHero>span{font-size:10px;letter-spacing:.22em;color:#28a9df;font-weight:bold}
+
+.policyHero h1{max-width:950px;font-size:clamp(40px,5vw,70px);margin:25px 0}
+
+.policyHero>p{max-width:760px;color:#c5cfd4;line-height:1.7}
+
+.policyHero>div{display:flex;gap:30px;margin-top:45px;padding-top:22px;border-top:1px solid #ffffff33;font-size:10px;letter-spacing:.12em}
+
+.policyLayout{display:grid;grid-template-columns:280px 1fr;gap:70px;max-width:1280px;margin:0 auto;padding:80px 5vw}
+
+.policyLayout aside{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;border-top:3px solid #2f82c4}
+
+.policyLayout aside a{font-size:12px;padding:14px 0;border-bottom:1px solid #ccd3d7;color:#4f5a61}
+
+.policyContent{max-width:820px}
+
+.policyIntro{background:#dfe9ee;padding:35px;margin-bottom:55px}
+
+.policyIntro h2{margin-top:0}
+
+.policyIntro p,.policyContent article p{line-height:1.78;color:#4f5a61}
+
+.policyContent article{scroll-margin-top:120px;padding:45px 0;border-bottom:1px solid #cbd3d7}
+
+.policyContent article>span{font-size:10px;color:#2f82c4;font-weight:bold}
+
+.policyContent article h2{font-size:30px;margin:12px 0 25px;letter-spacing:-.025em}
+
+.policyContact a{color:#2f82c4;text-decoration:underline}
+
+.legalRefs{padding:35px 0}
+
+.legalRefs h3{font-size:14px}
+
+.legalRefs p{font-size:12px;color:#69757b;line-height:1.6}
+
+
+.eccobioPage{background:#f3f2ea;color:#143f2c}
+
+.ecoNav{height:90px;padding:0 6vw;background:#fff;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d9dfd7}
+
+.ecoNav>a:first-child img{width:190px}
+
+.ecoNav>div{display:flex;flex-direction:column;text-align:center}
+
+.ecoNav>div span{font-size:8px;letter-spacing:.18em}
+
+.ecoNav>div b{font-size:13px;margin-top:4px}
+
+.ecoNav>a:last-child{font-size:12px}
+
+.ecoHero{display:grid;grid-template-columns:58% 42%;background:#0f402d;color:#fff;min-height:570px}
+
+.ecoHero>div{padding:100px 8vw}
+
+.ecoHero span,.ecoStory>span,.ecoLab>div>span{font-size:10px;letter-spacing:.2em;color:#a8c63a;font-weight:bold}
+
+.ecoHero h1{font-size:clamp(43px,5vw,76px);margin:22px 0}
+
+.ecoHero p{color:#d4e0d8;line-height:1.75}
+
+.ecoHero>img{width:100%;height:100%;object-fit:contain;background:#fff;padding:5vw}
+
+.ecoStory{padding:100px 7vw}
+
+.ecoStory h2{font-size:clamp(34px,4vw,56px);max-width:850px;line-height:1.1;margin:20px 0 50px}
+
+.ecoStory img{width:100%;display:block;box-shadow:0 20px 60px #143f2c1f}
+
+.ecoPillars{display:grid;grid-template-columns:repeat(3,1fr);padding:0 7vw 100px}
+
+.ecoPillars article{border:1px solid #aebba7;padding:35px;min-height:250px}
+
+.ecoPillars article span{font-size:10px;color:#6baa3a}
+
+.ecoPillars h3{font-size:26px}
+
+.ecoPillars p{color:#516258;line-height:1.7}
+
+.ecoLab{display:grid;grid-template-columns:38% 62%;background:#0f402d;color:#fff}
+
+.ecoLab>div{padding:75px 5vw}
+
+.ecoLab h2{font-size:clamp(31px,3.5vw,50px);line-height:1.1}
+
+.ecoLab p,.ecoLab li{color:#d4e0d8;line-height:1.7}
+
+.ecoLab ul{padding-left:18px}
+
+.ecoLab figure{margin:0;background:#fff}
+
+.ecoLab figure img{width:100%;height:100%;object-fit:contain}
+
+.ecoLab figcaption{color:#143f2c;padding:10px 18px;font-size:9px;letter-spacing:.1em}
+
+.ecoFooter{padding:55px 7vw;background:#fff;display:flex;justify-content:space-between;align-items:center}
+
+.ecoFooter>div{display:flex;gap:20px}
+
+.ecoFooter span{font-size:9px;letter-spacing:.12em}
+
+.ecoFooter>a{background:#143f2c;color:#fff;padding:16px 20px;font-size:12px}
+.ecoLinks{display:flex;gap:10px;align-items:center}.ecoLinks a{background:#143f2c;color:#fff;padding:16px 20px;font-size:12px}.ecoLinks a:first-child{background:#6baa3a}
+
+
+.mineralPage{background:#f1f4f2;color:#153d2c}.mineralNav{height:90px;padding:0 6vw;background:#fff;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d4ded8}.mineralNav>a:first-child img{width:190px}.mineralNav>div{display:flex;flex-direction:column;text-align:center}.mineralNav>div span{font-size:8px;letter-spacing:.18em}.mineralNav>div b{font-size:13px;margin-top:4px}.mineralNav>a:last-child{font-size:12px}.mineralHero{position:relative;background:#0d3b29}.mineralHero>img{display:block;width:100%;max-height:760px;object-fit:cover}.mineralHero>div{position:absolute;left:6vw;bottom:5vw;background:#0d3b29e8;color:#fff;padding:35px 42px;max-width:670px}.mineralHero span,.mineralIntro>span{font-size:10px;letter-spacing:.2em;color:#9fc43d;font-weight:bold}.mineralHero h1{font-size:clamp(36px,4vw,58px);margin:14px 0}.mineralHero p{color:#d1ddd6;line-height:1.7}.mineralIntro{padding:100px 7vw}.mineralIntro>h2{font-size:clamp(34px,4vw,56px);line-height:1.1;max-width:900px}.mineralIntro>p{color:#54665d;line-height:1.75;max-width:850px}.mineralIntro>div{display:grid;grid-template-columns:repeat(4,1fr);margin-top:55px;border-top:1px solid #b9c6be;border-left:1px solid #b9c6be}.mineralIntro article{padding:28px;border-right:1px solid #b9c6be;border-bottom:1px solid #b9c6be;min-height:250px}.mineralIntro article>span{font-size:10px;color:#6baa3a}.mineralIntro h3{font-size:21px;margin:24px 0 14px}.mineralIntro article p{color:#54665d;line-height:1.65;font-size:13px}.mineralGallery{padding:0 7vw 100px;display:grid;gap:25px}.mineralGallery figure{margin:0;background:#fff;box-shadow:0 14px 45px #153d2c14}.mineralGallery img{display:block;width:100%}.mineralGallery figcaption{padding:14px 20px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#52635a}.mineralPrinciples{background:#0d3b29;color:#fff;padding:50px 7vw;display:flex;justify-content:space-between;align-items:center}.mineralPrinciples>div{display:flex;gap:22px}.mineralPrinciples span{font-size:9px;letter-spacing:.12em}.mineralPrinciples a{background:#9fc43d;color:#153d2c;padding:16px 20px;font-size:12px;font-weight:bold}
+.c88Page{background:#f2f5fa;color:#10275b}
+.c88Nav{height:90px;padding:0 6vw;background:#fff;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d8e0ec}
+.c88Nav>a:first-child img{width:190px}
+.c88Nav>div{display:flex;flex-direction:column;text-align:center}
+.c88Nav>div span{font-size:8px;letter-spacing:.18em}
+.c88Nav>div b{font-size:13px;margin-top:4px}
+.c88Nav>a:last-child{font-size:12px}
+.c88Hero{display:grid;grid-template-columns:58% 42%;background:linear-gradient(135deg,#071b48,#0a398b);color:#fff;min-height:560px}
+.c88Hero>div{padding:100px 8vw}
+.c88Hero span,.c88Origin>div:first-child>span,.c88Architecture>span,.hugShowcase>div>span{font-size:10px;letter-spacing:.2em;color:#45b8ff;font-weight:bold}
+.c88Hero h1{font-size:clamp(43px,5vw,74px);margin:22px 0}
+.c88Hero p{color:#d1dff5;line-height:1.75}
+.c88Hero>img{width:100%;height:100%;object-fit:contain;background:#fff;padding:5vw}
+.c88Origin{padding:100px 7vw}
+.c88Origin>div:first-child{display:grid;grid-template-columns:1fr 2fr;gap:5vw;align-items:end}
+.c88Origin h2{font-size:clamp(34px,4vw,56px);line-height:1.1;margin:20px 0}
+.originCode{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:0!important;margin-top:55px}
+.originCode article{background:#fff;border:1px solid #cdd8e8;padding:35px;min-height:280px}
+.originCode article>b{font-size:54px;color:#2f82c4}
+.originCode h3{font-size:23px}
+.originCode p{color:#52637d;line-height:1.7}
+.c88Architecture{padding:100px 7vw;background:#071b48;color:#fff}
+.c88Architecture>h2{font-size:clamp(34px,4vw,56px);max-width:900px;line-height:1.1}
+.c88Products{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:55px}
+.c88Products article{background:#fff;color:#152b58;padding:32px;min-height:340px}
+.c88Products article>span{display:block;color:#2f82c4;font-size:10px;font-weight:bold}
+.c88Products small{display:block;margin-top:30px;letter-spacing:.14em;font-size:9px}
+.c88Products h3{font-size:28px}
+.c88Products p{color:#52637d;line-height:1.7}
+.c88Products a{display:inline-block;margin-top:18px;color:#2f82c4;font-size:12px;border-bottom:1px solid #2f82c4;padding-bottom:5px}
+.payPortfolio{padding:100px 7vw;background:#fff}.payPortfolioHead{display:grid;grid-template-columns:1fr 2fr 1fr;gap:5vw;align-items:end;margin-bottom:50px}.payPortfolioHead>span{font-size:10px;letter-spacing:.2em;color:#2f82c4;font-weight:bold}.payPortfolioHead h2{font-size:clamp(34px,4vw,56px);line-height:1.1;margin:0}.payPortfolioHead p{color:#52637d;line-height:1.7}.payPortfolio>img{display:block;width:100%;border:1px solid #d5deec}.payProductGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.payProductGrid article{background:#f2f5fa;padding:30px;min-height:280px;border-top:4px solid #2f82c4}.payProductGrid article:nth-child(2){border-color:#f27b18}.payProductGrid article:nth-child(3){border-color:#232b39}.payProductGrid article>span{font-size:10px;color:#2f82c4}.payProductGrid small{display:block;margin-top:25px;font-size:9px;letter-spacing:.14em}.payProductGrid h3{font-size:26px}.payProductGrid p{color:#52637d;line-height:1.65}.payProductGrid a{color:#2f82c4;font-size:12px}.dashboardBenefits{display:grid;grid-template-columns:repeat(4,1fr);margin-top:25px;border:1px solid #d5deec}.dashboardBenefits article{padding:25px;border-right:1px solid #d5deec}.dashboardBenefits article:last-child{border-right:0}.dashboardBenefits b{font-size:14px}.dashboardBenefits p{color:#52637d;font-size:12px;line-height:1.55}
+.hugShowcase{display:grid;grid-template-columns:50% 50%;background:#fff}
+.hugShowcase>div{padding:85px 7vw}
+.hugShowcase h2{font-size:clamp(34px,4vw,56px);margin:20px 0}
+.hugShowcase p{color:#52637d;line-height:1.7}
+.hugShowcase>div>div{display:flex;gap:10px;margin-top:30px}
+.hugShowcase>div>div b{background:#f27b18;color:#fff;padding:13px 18px}
+.hugShowcase>img{width:100%;height:100%;object-fit:cover}
+.techPortfolio{padding:100px 7vw;background:#fff}.techIntro{display:grid;grid-template-columns:1fr 2fr 1fr;gap:5vw;align-items:end;margin-bottom:55px}.techIntro>span,.techProducts article span,.techIntegration>div>span{font-size:10px;letter-spacing:.2em;color:#f27b18;font-weight:bold}.techIntro h2{font-size:clamp(34px,4vw,56px);line-height:1.1;margin:0}.techIntro p{color:#63554f;line-height:1.7}.techProducts{display:grid;gap:20px}.techProducts article{display:grid;grid-template-columns:1fr 1fr;background:#4c2d22;color:#fff;min-height:560px;overflow:hidden}.techProducts article>div{padding:65px 5vw}.techProducts article>img{width:100%;height:100%;object-fit:cover}.techProducts h3{font-size:clamp(38px,4vw,58px);margin:18px 0}.techProducts p,.techProducts li{color:#eadbd4;line-height:1.7}.techProducts ul{padding-left:18px}.mobyProduct{background:#33231d!important}.techIntegration{display:grid;grid-template-columns:55% 45%;margin-top:20px;background:#f3eee9}.techIntegration>img{width:100%;height:100%;object-fit:contain;background:#fff}.techIntegration>div{padding:60px 5vw}.techIntegration h3{font-size:34px;margin:18px 0}.techIntegration p{color:#63554f;line-height:1.7}.techIntegration>div>div{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}.techIntegration>div>div b{background:#10275b;color:#fff;padding:11px 15px;font-size:11px}.techIntegration>div>div b:nth-child(n+2){background:#f27b18}
+.c88Footer{padding:55px 7vw;background:#e5ebf5;display:flex;justify-content:space-between;align-items:center}
+.c88Footer p{max-width:700px;font-size:11px;color:#52637d}
+.c88Footer a{background:#0b347c;color:#fff;padding:16px 20px;font-size:12px}
+
+.protectedMedia{-webkit-user-select:none;user-select:none}
+
+.protectedMedia img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
+
+.protectedImage{position:relative;overflow:hidden}
+
+.protectedImage>i{position:absolute;right:16px;bottom:14px;background:#0b2f22c7;color:#fff;padding:8px 11px;font-size:8px;letter-spacing:.12em;font-style:normal;z-index:2}
+
+.equipmentPortfolio{padding:100px 7vw;background:#fff}
+
+.equipmentIntro{display:grid;grid-template-columns:1fr 2fr 1fr;gap:5vw;align-items:end;margin-bottom:50px}
+
+.equipmentIntro>span{font-size:10px;letter-spacing:.2em;color:#6baa3a;font-weight:bold}
+
+.equipmentIntro h2{font-size:clamp(34px,4vw,56px);line-height:1.1;margin:0}
+
+.equipmentIntro p{color:#516258;line-height:1.7}
+
+.portfolioImage{border:1px solid #d2dad0}
+
+.portfolioImage:after{content:"www.eccobio.com.br · contato@eccobio.com.br · 0800 088 8880";position:absolute;left:0;right:0;bottom:0;z-index:1;padding:9px 16px;background:#0b2f22;color:#fff;font-size:9px;letter-spacing:.1em;text-align:left}
+
+.portfolioImage>i{bottom:7px;z-index:2}
+
+.portfolioImage img{display:block;width:100%}
+
+.equipmentList{display:grid;grid-template-columns:repeat(4,1fr);margin-top:25px;border-top:1px solid #c4cec0;border-left:1px solid #c4cec0}
+
+.equipmentList article{padding:18px;border-right:1px solid #c4cec0;border-bottom:1px solid #c4cec0;display:flex;gap:12px;align-items:center}
+
+.equipmentList span{font-size:9px;color:#6baa3a}
+
+.equipmentList b{font-size:11px;line-height:1.35}
+
+.ecoLab .protectedImage>i{bottom:40px}
+
+
+.loginPage{min-height:100vh;display:grid;grid-template-columns:56% 44%;background:#fff}
+
+.loginBrand{background:linear-gradient(145deg,#15242e,#243b4a 70%,#2f82c4);color:#fff;padding:55px 7vw;display:flex;flex-direction:column;justify-content:space-between}
+
+.loginBrand>a img{width:230px;background:#fff;padding:7px}
+
+.loginBrand>div span,.loginBox>span,.pageTitle>span,.dashHero span,.dashSectionHead span{font-size:10px;letter-spacing:.2em;color:#28a9df;font-weight:bold}
+
+.loginBrand h1{font-size:clamp(45px,5vw,72px);margin:22px 0}
+
+.loginBrand p{color:#c6d1d7;max-width:550px;line-height:1.7}
+
+.loginBrand>small{letter-spacing:.12em}
+
+.loginPanel{display:flex;align-items:center;justify-content:center;padding:7vw}
+
+.loginBox{width:100%;max-width:430px}
+
+.loginBox h2{font-size:38px;margin:15px 0 8px}
+
+.loginBox>p{color:#69757b}
+
+.loginBox>label{display:flex;flex-direction:column;gap:8px;font-size:12px;font-weight:bold;margin-top:25px}
+
+.loginBox input{border:1px solid #cbd3d7;padding:16px;font:inherit}
+
+.loginOptions{display:flex;justify-content:space-between;font-size:11px;margin:18px 0}
+
+.loginOptions label{display:flex;gap:7px}
+
+.loginOptions input{padding:0}
+
+.loginBox>button,.consentBox>button{width:100%;border:0;background:#2f82c4;color:#fff;padding:18px;font-weight:bold;cursor:pointer}
+
+.consentBox>button:disabled{background:#a8b4bc;color:#eef2f4;cursor:not-allowed}
+
+.loginBox>small{display:block;text-align:center;color:#899298;margin-top:12px}
+
+.loginSupport{text-align:center;border-top:1px solid #ddd;margin-top:30px;padding-top:22px;font-size:12px}
+
+.loginSupport a{color:#2f82c4;font-weight:bold}
+
+.consentPage{min-height:100vh;background:#e9eef1;display:flex;align-items:center;justify-content:center;padding:40px}
+
+.consentBox{max-width:680px;background:#fff;padding:55px;box-shadow:0 20px 70px #1d2a321c}
+
+.consentBox>img{width:220px;margin-bottom:35px}
+
+.consentBox>span{color:#2f82c4;font-size:10px;letter-spacing:.2em;font-weight:bold}
+
+.consentBox h1{font-size:42px;margin:18px 0}
+
+.consentBox>p{color:#596168;line-height:1.7}
+
+.consentLinks{border-top:1px solid #ddd;margin:30px 0}
+
+.consentLinks a{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid #ddd;font-size:13px}
+
+.acceptCheck{display:flex;align-items:center;gap:10px;font-size:12px;margin:25px 0}
+
+.consentBox>small{display:block;color:#8a9398;line-height:1.5;margin-top:15px}
+
+.dashboard{min-height:100vh;background:#edf1f3;padding-left:245px}
+
+.dashSide{position:fixed;left:0;top:0;bottom:0;width:245px;background:#182730;color:#fff;padding:30px 22px;display:flex;flex-direction:column}
+
+.dashSide>img{width:185px;background:#fff;padding:5px;margin-bottom:45px}
+
+.dashSide nav{display:flex;flex-direction:column;gap:5px}
+
+.dashSide nav button,.dashSide nav a{background:transparent;border:0;color:#b9c5cb;text-align:left;padding:13px 15px;font-size:12px;cursor:pointer}
+
+.dashSide nav .active,.dashSide nav button:hover,.dashSide nav a:hover{background:#2f82c4;color:#fff}
+
+.dashSide nav i{float:right;background:#28a9df;color:#fff;border-radius:20px;padding:2px 7px;font-style:normal}
+
+.sideHelp{margin-top:auto;border-top:1px solid #ffffff2b;padding-top:25px;display:flex;flex-direction:column;gap:8px;font-size:11px}
+
+.sideHelp span{color:#aebbc1}
+
+.sideHelp a{color:#28a9df}
+
+.dashMain{padding:0 4vw 80px}
+
+.dashMain>header{height:92px;display:flex;justify-content:space-between;align-items:center}
+
+.dashMain>header>div:first-child span{font-size:9px;letter-spacing:.18em;color:#6c787e}
+
+.dashMain>header h2{margin:5px 0;font-size:21px}
+
+.userBadge{display:flex;align-items:center;gap:10px}
+
+.userBadge>b{background:#2f82c4;color:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center}
+
+.userBadge>span{display:flex;flex-direction:column;font-size:11px}
+
+.userBadge small{color:#7b878d}
+
+.userBadge button{border:0;background:none;color:#7b878d;cursor:pointer}
+
+.dashHero{background:#1e3543;color:#fff;padding:42px;display:flex;justify-content:space-between;align-items:center}
+
+.dashHero h1{font-size:38px;margin:12px 0}
+
+.dashHero p{color:#bfcbd1}
+
+.health{display:flex;flex-direction:column;border-left:1px solid #ffffff3b;padding-left:50px;min-width:220px}
+
+.health>b{font-size:54px;color:#28a9df}
+
+.health>small{color:#bfcbd1}
+
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+
+.metrics article{background:#fff;padding:22px}
+
+.metrics span{display:block;font-size:9px;letter-spacing:.12em;color:#68747a}
+
+.metrics b{display:block;font-size:32px;margin:10px 0}
+
+.metrics small{color:#7b878d}
+
+.dashSectionHead{display:flex;justify-content:space-between;align-items:end;margin:45px 0 18px}
+
+.dashSectionHead h2{margin:8px 0}
+
+.dashSectionHead button{border:0;background:none;color:#2f82c4}
+
+.caseList{background:#fff}
+
+.caseList article{display:grid;grid-template-columns:2fr 1fr 1fr 55px 1.2fr;align-items:center;gap:20px;padding:20px;border-bottom:1px solid #e1e6e8}
+
+.caseList h3{font-size:14px;margin:5px 0}
+
+.caseList small{color:#77838a}
+
+.caseStatus{font-size:11px;color:#2f82c4}
+
+.progress,.bigProgress{height:6px;background:#dbe2e5}
+
+.progress i,.bigProgress i{display:block;height:100%;background:#2f82c4}
+
+.pageTitle{padding:45px 0 30px}
+
+.pageTitle h1{font-size:42px;margin:12px 0}
+
+.pageTitle p{color:#69757b}
+
+.processCards,.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+
+.processCards article,.catalog article{background:#fff;padding:28px}
+
+.processCards article>span{font-size:11px;color:#2f82c4}
+
+.processCards h2,.catalog h2{font-size:20px;min-height:50px}
+
+.bigProgress{margin-top:25px}
+
+.processCards article>p{font-size:11px;color:#69757b}
+
+.processCards article>button,.catalog button{margin-top:25px;border:0;background:#1d2a32;color:#fff;padding:13px;cursor:pointer}
+
+.catalog article>span{font-size:10px;color:#2f82c4}
+
+.catalog p{color:#69757b;font-size:13px;line-height:1.6}
+
+.aiLauncher{position:fixed;right:28px;bottom:25px;background:#2f82c4;color:#fff;border:0;border-radius:30px;padding:15px 22px;box-shadow:0 10px 30px #1c3e5266;cursor:pointer}
+
+.aiLauncher span{font-size:18px;margin-right:8px}
+
+.aiChat{position:fixed;right:28px;bottom:85px;width:370px;height:560px;background:#fff;box-shadow:0 20px 70px #11263355;display:flex;flex-direction:column;z-index:30}
+
+.aiChat>header{background:#1d2a32;color:#fff;padding:18px;display:flex;justify-content:space-between}
+
+.aiChat>header div{display:flex;flex-direction:column}
+
+.aiChat>header small{color:#aabac2}
+
+.aiChat>header button{background:none;border:0;color:#fff;font-size:24px}
+
+.chatBody{flex:1;overflow:auto;padding:18px;background:#f3f6f7}
+
+.chatBody p{font-size:12px;line-height:1.55;padding:12px;margin:8px 0;max-width:82%}
+
+.chatBody .ai{background:#fff}
+
+.chatBody .user{background:#2f82c4;color:#fff;margin-left:auto}
+
+.quick{padding:8px 14px;display:flex;gap:6px}
+
+.quick button{border:1px solid #2f82c4;color:#2f82c4;background:#fff;padding:7px;font-size:9px}
+
+.aiChat>footer{display:flex;padding:12px;border-top:1px solid #ddd}
+
+.aiChat>footer input{flex:1;border:0;outline:none}
+
+.aiChat>footer button{border:0;background:#2f82c4;color:#fff;width:36px;height:36px}
+
+.aiNotice{padding:0 14px 10px;color:#899399;font-size:8px}
+
+
+.contact{padding:110px 7vw;display:grid;grid-template-columns:60% 40%;background:var(--gold)}
+
+
+.contact h2{margin:0}
+
+
+.contact>div:last-child{padding-top:35px}
+
+
+.contact p{line-height:1.7;max-width:460px}
+
+
+.primary.dark{background:var(--ink);margin-top:25px;gap:25px}
+
+
+footer{padding:55px 7vw;background:#111;color:#aaa;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;font-size:11px}
+
+
+.footerBrand{color:#fff}
+
+
+.footerBrand img{background:transparent;padding:0;width:145px;height:145px;border-radius:50%;object-fit:cover}
+
+
+footer p:last-child{text-align:right}
+
+
+@media(max-width:850px){.topbar{height:76px}
+
+
+.leadership{grid-template-columns:1fr}
+.leaderText h2{font-size:clamp(24px,7vw,32px)}.leaderPhoto .leaderSecondary{right:14px;bottom:14px;border-width:4px}
+
+.leaderPhoto{min-height:500px}
+
+.leaderText{padding:65px 7vw}
+
+
+.portfolioHead{grid-template-columns:1fr}
+
+.clientGrid{grid-template-columns:1fr}
+
+.clientLogo{height:240px}
+
+
+.saasPortfolio{grid-template-columns:1fr}
+
+.saasImage{min-height:430px}
+
+.saasContent{padding:55px 7vw}
+
+.productCards{grid-template-columns:1fr}
+
+
+.eccobioTop{grid-template-columns:1fr}
+
+.eccobioSummary{grid-template-columns:1fr}
+
+.eccobioValues{grid-template-columns:1fr 1fr}
+
+.eccobioValues span:last-child{grid-column:1/-1}
+
+
+.hydroFeature{grid-template-columns:1fr}
+
+.hydroText{padding:45px 7vw}
+
+.hydroBenefits{grid-template-columns:1fr}
+
+
+.transactionTitle{grid-template-columns:1fr}
+
+.transactionFlow,.solutionGrid{grid-template-columns:1fr}
+
+
+.companyReach{grid-template-columns:1fr 1fr}
+
+.companyReach>div{border-bottom:1px solid #aeb9bf}
+
+.companyReach>div:last-child{grid-column:1/-1}
+
+
+.brandOrigin{grid-template-columns:1fr}
+
+.originVisual{min-height:350px}
+
+.originText{padding:65px 7vw}
+
+
+.policyHeader{height:76px}
+
+.policyHeader .brand img{width:170px}
+
+.policyHero{padding:65px 7vw}
+
+.policyHero>div{flex-direction:column;gap:10px}
+
+.policyLayout{grid-template-columns:1fr;padding:50px 7vw}
+
+.policyLayout aside{display:none}
+
+.policyContent article h2{font-size:25px}
+
+
+.eccobioBanner>div:last-child{display:block;padding:35px 7vw}
+.mineralBanner>div:last-child{display:block;padding:35px 7vw}.mineralBanner>div:last-child p{margin-top:15px}.mineralNav>div{display:none}.mineralNav>a:first-child img{width:160px}.mineralHero>div{position:relative;left:auto;bottom:auto;padding:45px 7vw}.mineralIntro{padding:65px 7vw}.mineralIntro>div{grid-template-columns:1fr}.mineralGallery{padding:0 7vw 65px}.mineralPrinciples{display:block}.mineralPrinciples>div{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-bottom:30px}.mineralPrinciples a{display:inline-block}
+
+.c88Banner>div:last-child{display:block;padding:35px 7vw}
+.c88Banner>div:last-child p{margin-top:15px}
+.c88Nav>div{display:none}
+.c88Nav>a:first-child img{width:160px}
+.c88Hero{grid-template-columns:1fr}
+.c88Hero>div{padding:65px 7vw}
+.c88Hero>img{min-height:300px}
+.c88Origin{padding:65px 7vw}
+.c88Origin>div:first-child,.originCode,.c88Products{grid-template-columns:1fr!important}
+.c88Architecture{padding:65px 7vw}
+.payPortfolio{padding:65px 7vw}.payPortfolioHead,.payProductGrid,.dashboardBenefits{grid-template-columns:1fr}.dashboardBenefits article{border-right:0;border-bottom:1px solid #d5deec}
+.hugShowcase{grid-template-columns:1fr}
+.hugShowcase>div{padding:65px 7vw}
+.hugShowcase>img{max-height:600px}
+.techPortfolio{padding:65px 7vw}.techIntro,.techProducts article,.techIntegration{grid-template-columns:1fr}.techProducts article>div{padding:50px 7vw}.techProducts article>img{max-height:650px}.mobyProduct>img{order:2}.techIntegration>div{padding:50px 7vw}
+.c88Footer{display:block}
+.c88Footer a{display:inline-block;margin-top:20px}
+
+.eccobioBanner>div:last-child p{margin-top:15px}
+
+.ecoNav>div{display:none}
+
+.ecoNav>a:first-child img{width:160px}
+
+.ecoHero{grid-template-columns:1fr}
+
+.ecoHero>div{padding:65px 7vw}
+
+.ecoHero>img{min-height:330px}
+
+.ecoStory{padding:65px 7vw}
+
+.ecoPillars{grid-template-columns:1fr;padding:0 7vw 65px}
+
+.ecoLab{grid-template-columns:1fr}
+
+.ecoLab>div{padding:55px 7vw}
+
+.ecoFooter{display:block}
+
+.ecoFooter>div{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-bottom:30px}
+
+
+.equipmentPortfolio{padding:65px 7vw}
+
+.equipmentIntro{grid-template-columns:1fr}
+
+.equipmentList{grid-template-columns:1fr 1fr}
+
+.protectedImage>i{font-size:6px;right:6px;bottom:6px}
+
+
+.loginPage{grid-template-columns:1fr}
+
+.loginBrand{min-height:48vh;padding:35px 7vw}
+
+.loginPanel{padding:60px 8vw}
+
+.consentBox{padding:35px 25px}
+
+.consentBox h1{font-size:32px}
+
+.dashboard{padding-left:0;padding-bottom:75px}
+
+.dashSide{position:fixed;z-index:20;top:auto;right:0;width:auto;height:65px;padding:8px;background:#182730}
+
+.dashSide>img,.sideHelp{display:none}
+
+.dashSide nav{height:100%;flex-direction:row;justify-content:space-around}
+
+.dashSide nav button,.dashSide nav a{font-size:0;padding:12px}
+
+.dashSide nav button:first-letter,.dashSide nav a:first-letter{font-size:20px}
+
+.dashMain{padding:0 5vw 70px}
+
+.userBadge>span{display:none}
+
+.dashHero{display:block;padding:28px}
+
+.dashHero h1{font-size:29px}
+
+.health{border-left:0;border-top:1px solid #ffffff3b;padding:22px 0 0;margin-top:25px}
+
+.metrics{grid-template-columns:1fr 1fr}
+
+.caseList article{grid-template-columns:2fr 1fr}
+
+.caseList .progress,.caseList article>b,.caseList article>small:last-child{display:none}
+
+.processCards,.catalog{grid-template-columns:1fr}
+
+.aiChat{right:3vw;bottom:76px;width:94vw;height:68vh}
+
+.aiLauncher{bottom:80px}
+
+.dashMain>header{height:78px}
+
+
+.topbar nav{display:none}
+
+
+.navCta{padding:12px}
+
+
+.hero{min-height:auto}
+
+
+.heroGrid{width:100%;padding:70px 6vw 100px}
+
+
+.heroArt{display:none}
+
+
+.heroFoot span:last-child{display:none}
+
+
+.statement,.contact{grid-template-columns:1fr;gap:45px;padding:80px 6vw}
+
+
+.sectionHead,.sectorIntro{display:block}
+
+
+.sectionHead>p,.sectorIntro p{width:100%;margin-top:30px}
+
+
+.serviceGrid{grid-template-columns:1fr}
+
+
+.sectorList article{grid-template-columns:1fr}
+
+
+.sectorVisual{min-height:180px}
+
+
+.sectorList article>div:last-child{padding:40px 7vw}
+
+
+.contact>div:last-child{padding:0}
+.marketPanel{padding:65px 7vw}.marketHead,.marketNote{grid-template-columns:1fr}.marketWidget{padding:0;overflow:hidden}
+
+
+footer{grid-template-columns:1fr;gap:25px}
+
+
+footer p:last-child{text-align:left}
+
+
+.brand b{font-size:14px}
+
+
+.brand small{font-size:7px}
+
+
+}
+
+/* Status executivo do Centro de Hidrometalurgia Eccobio */
+.mineralHero:after{content:"PROJETO EM IMPLANTAÇÃO";position:absolute;top:34px;right:4vw;z-index:2;padding:13px 18px;background:#9fc43d;color:#153d2c;border-left:5px solid #fff;box-shadow:0 10px 28px #0005;font-size:11px;font-weight:800;letter-spacing:.16em}
+@media(max-width:760px){.mineralHero:after{top:18px;right:7vw;padding:11px 14px;font-size:9px;letter-spacing:.12em}}
+
+/* Mineração · landing técnica */
+.miningBanner .v1{background-image:linear-gradient(90deg,#081729b8,#08172916),url('/blend-concentrada-polimetalica.png');background-size:cover;background-position:center}.licensingBadge{position:absolute;right:24px;top:24px;max-width:280px;padding:12px 15px;background:#d5a62f;color:#091b31;font-size:9px;line-height:1.35;letter-spacing:.13em;box-shadow:0 8px 25px #0006}
+.miningPage{background:#f3f5f7;color:#102338}.miningNav{height:90px;padding:0 6vw;background:#fff;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dce2e8}.miningNav>a:first-child img{width:190px}.miningNav>div{display:flex;flex-direction:column;text-align:center}.miningNav>div span{font-size:8px;letter-spacing:.2em;color:#2f82c4}.miningNav>div b{margin-top:5px;font-size:12px;letter-spacing:.08em}.miningNav>a:last-child{font-size:12px;color:#536478}
+.miningHero{position:relative;min-height:720px;background:#071629;overflow:hidden;color:#fff}.miningHero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.miningHeroShade{position:absolute;inset:0;background:linear-gradient(90deg,#061426f2 0%,#071a2ac9 42%,#06142625 76%),linear-gradient(0deg,#061426aa 0%,transparent 45%)}.miningHeroContent{position:relative;z-index:1;padding:105px 7vw;max-width:850px}.researchBadge{display:inline-block;margin-bottom:40px;padding:13px 18px;background:#d5a62f;color:#102338;border-left:5px solid #fff;font-size:10px;letter-spacing:.15em}.miningHeroContent>span,.miningOverview span,.blendTitle>span,.mineHead>span,.expansion>div:first-child>span,.validation>div>span,.miningContact span{display:block;color:#48a9df;font-size:10px;font-weight:bold;letter-spacing:.2em}.miningHero h1{max-width:740px;margin:18px 0 25px;font-size:clamp(48px,6vw,88px);line-height:.98;letter-spacing:-.055em}.miningHero p{max-width:670px;color:#d0d9e2;font-size:17px;line-height:1.7}.miningHeroContent>a{display:inline-block;margin-top:25px;padding:17px 22px;background:#2f82c4;color:#fff;font-size:12px;font-weight:bold}.mineralLegend{position:absolute;z-index:1;right:6vw;bottom:45px;display:flex;gap:8px}.mineralLegend span{display:grid;width:48px;height:48px;place-items:center;border:1px solid #ffffff66;background:#08182ac9;color:#fff;font-size:11px;font-weight:bold}
+.miningOverview{display:grid;grid-template-columns:1fr 1fr;gap:9vw;padding:105px 7vw;background:#fff}.miningOverview h2,.blendTitle h2,.mineHead h2,.expansion h2,.validation h2,.miningContact h2{margin:18px 0;font-size:clamp(36px,4vw,60px);line-height:1.06;letter-spacing:-.045em}.miningOverview p{margin:0 0 22px;color:#536478;line-height:1.75}
+.blendProgram{padding:100px 7vw;background:#0b1f35;color:#fff}.blendTitle{display:grid;grid-template-columns:1fr 2fr 1.1fr;gap:4vw;align-items:start}.blendTitle h2{margin:0}.blendTitle p{margin:0;color:#bdc9d4;line-height:1.7}.targetPanel{margin:55px 0 28px;padding:34px;background:#122d49;border-top:4px solid #d5a62f}.targetPanel small{color:#d5a62f;font-size:9px;letter-spacing:.18em}.targetPanel>div{display:flex;gap:8vw;margin:27px 0}.targetPanel b{font-size:20px}.targetPanel em{display:block;color:#48a9df;font-size:35px;font-style:normal}.targetPanel p{margin:0;color:#aebdca;font-size:11px;line-height:1.6}.phaseGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ffffff22}.phaseGrid article{min-height:260px;padding:30px;background:#0e263f}.phaseGrid span{color:#48a9df;font-size:11px}.phaseGrid h3{margin:35px 0 16px;font-size:20px}.phaseGrid p{color:#aebdca;font-size:13px;line-height:1.65}
+.minePortfolio{padding:105px 7vw;background:#e9edf1}.mineHead{display:grid;grid-template-columns:1fr 2fr 1fr;gap:4vw;align-items:end;margin-bottom:55px}.mineHead h2{margin:0}.mineHead p{color:#536478;line-height:1.65}.mineGrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.mineGrid article{position:relative;padding:42px;background:#fff;border-top:5px solid #2f82c4}.mineNumber{position:absolute;right:30px;top:22px;color:#d9e0e6;font-size:58px;font-weight:800}.mineState{display:inline-block;padding:7px 10px;background:#102338;color:#fff;font-size:9px;font-weight:bold}.mineGrid small{display:block;margin-top:28px;color:#2f82c4;letter-spacing:.15em;text-transform:uppercase}.mineGrid h3{margin:10px 0 18px;font-size:33px}.mineComposition{padding:15px;background:#edf2f6;color:#102338!important;font-weight:bold}.mineGrid article>p{color:#536478;line-height:1.6;font-size:13px}.mineGrid dl{display:grid;grid-template-columns:145px 1fr;margin-top:25px;border-top:1px solid #dae1e7}.mineGrid dt,.mineGrid dd{margin:0;padding:12px 0;border-bottom:1px solid #dae1e7;font-size:11px;line-height:1.5}.mineGrid dt{color:#718092}.mineGrid dd{font-weight:bold}.mineGrid details{margin-top:20px}.mineGrid summary{display:flex;justify-content:space-between;cursor:pointer;color:#2f82c4;font-size:11px;font-weight:bold;letter-spacing:.08em}.mineGrid li{margin:8px 0;color:#536478;font-size:12px}
+.expansion{display:grid;grid-template-columns:1fr 2fr;gap:7vw;padding:105px 7vw;background:#fff}.expansionGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d8e0e7}.expansionGrid article{padding:30px;background:#f4f6f8}.expansionGrid b{color:#2f82c4}.expansionGrid h3{margin:40px 0 15px}.expansionGrid p{color:#536478;font-size:13px;line-height:1.65}
+.validation{display:grid;grid-template-columns:1fr 1fr;gap:8vw;padding:105px 7vw;background:#102338;color:#fff}.validation>div>p{color:#bec9d4;line-height:1.7}.validation ol{margin:0;padding:0;list-style:none}.validation li{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid #ffffff22}.validation li b{color:#48a9df;font-size:11px}.validation li span{max-width:270px;color:#d3dbe2;font-size:12px;text-align:right}.miningDisclaimer{padding:35px 7vw;background:#d5a62f;color:#102338;display:grid;grid-template-columns:1fr 4fr;gap:4vw}.miningDisclaimer strong{font-size:11px;letter-spacing:.14em}.miningDisclaimer p{margin:0;font-size:11px;line-height:1.7}.miningContact{display:grid;grid-template-columns:2fr 1fr;gap:7vw;padding:90px 7vw;background:#f6f8fa}.miningContact>div:last-child{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:15px}.miningContact a:first-child{padding:16px 18px;background:#2f82c4;color:#fff;font-size:12px;font-weight:bold}.miningContact a:nth-child(2){color:#2f82c4;font-weight:bold}.miningContact p{color:#536478;font-size:12px;line-height:1.6}
+@media(max-width:760px){.licensingBadge{right:15px;top:15px;max-width:220px;font-size:8px}.miningNav>div{display:none}.miningNav>a:first-child img{width:155px}.miningHero{min-height:680px}.miningHeroContent{padding:90px 7vw}.researchBadge{margin-bottom:30px;font-size:8px;line-height:1.45}.miningHero h1{font-size:48px}.mineralLegend{right:auto;left:7vw;bottom:25px;gap:5px}.mineralLegend span{width:34px;height:34px;font-size:8px}.miningOverview,.validation,.miningContact,.expansion{grid-template-columns:1fr;padding:65px 7vw}.blendProgram,.minePortfolio{padding:65px 7vw}.blendTitle,.mineHead{display:block}.blendTitle p,.mineHead p{margin-top:25px}.targetPanel>div{justify-content:space-between;gap:8px}.targetPanel b{font-size:13px}.targetPanel em{font-size:24px}.phaseGrid,.mineGrid,.expansionGrid{grid-template-columns:1fr}.mineGrid article{padding:32px 24px}.mineNumber{font-size:44px}.mineGrid dl{grid-template-columns:115px 1fr}.miningDisclaimer{grid-template-columns:1fr;gap:12px}}
+
+/* Identidade do sistema Cbsiss no Portal do Cliente */
+.loginBrand>a>img,.dashSide>img{display:none}
+.loginBrand>a{display:flex;width:max-content;align-items:center;gap:16px;color:#fff}.loginBrand>a:before,.consentBox:before,.dashSide:before{content:"";display:block;width:104px;height:76px;background:#030303 url('/cbsiss-logo-white.png') center 56%/220% auto no-repeat;border-radius:8px;box-shadow:0 10px 30px #0004}.loginBrand>a:after,.consentBox:after,.dashSide:after{content:"Cbsiss";font-size:31px;font-weight:700;letter-spacing:-.03em}
+.consentBox:before,.consentBox:after{display:none}.consentBox>span{display:block}.consentBrand{display:flex;align-items:center;gap:15px;margin-bottom:35px}.consentBrand img{display:block;width:104px;height:76px;object-fit:cover;background:#030303;border-radius:8px;box-shadow:0 10px 30px #0004}.consentBrand b{color:#173b67;font-size:31px;letter-spacing:-.03em}
+.dashSide:before{width:82px;height:62px;margin:0 auto}.dashSide:after{text-align:center;margin:8px 0 34px;color:#fff;font-size:23px}.dashSide nav{border-top:1px solid #ffffff1c;padding-top:18px}
+@media(max-width:760px){.loginBrand>a:before{width:86px;height:64px}.loginBrand>a:after{font-size:26px}.consentBrand img{width:82px;height:62px}.consentBrand b{font-size:25px}}
+
+/* Nova tela principal institucional */
+.hero{min-height:0;aspect-ratio:1877/838;background:#0b2238 url('/company-home-hero-faria-lima.png') center/cover no-repeat}.hero>.heroGrid{position:absolute;inset:0;width:100%;padding:0;z-index:5}.heroGrid>.eyebrow,.heroGrid>.heroQuote,.heroGrid>p,.hero>.heroArt,.hero>.heroFoot{display:none}.heroGrid>.heroActions{position:absolute;left:5.6%;bottom:20.5%;width:32%;height:82px;margin:0;gap:2.3vw}.heroGrid>.heroActions>a{height:100%;opacity:0;flex:1.35}.heroGrid>.heroActions>.textLink{flex:1}
+@media(max-width:760px){.hero{min-height:0;aspect-ratio:1877/838;background-size:contain;background-position:center;background-repeat:no-repeat}.heroGrid>.heroActions{display:none}}
